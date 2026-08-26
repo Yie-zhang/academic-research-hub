@@ -1,0 +1,22 @@
+# Secrets and local configuration
+*.dpapi
+*.key
+*.token
+.env*
+hub.config.local.psd1
+
+# Runtime and local state
+logs/
+runtime/
+.serena/
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+# Dependency / language-tool caches
+node_modules/
+.venv/
+__pycache__/
