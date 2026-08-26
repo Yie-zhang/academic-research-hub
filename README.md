@@ -33,6 +33,8 @@ The upstream components already provide the core capabilities. This repository a
 - the distinction between local `/readyz` and successful OpenAI control-plane polling;
 - clean-profile installation and isolated local-runtime E2E tests.
 
+For the engineering history behind these decisions, see [docs/MIGRATION_STORY.md](docs/MIGRATION_STORY.md).
+
 ## Public / private boundary
 
 The repository contains public lifecycle scripts, bootstrap logic, generated-profile logic, tests, architecture documentation, and non-secret examples.
@@ -149,7 +151,7 @@ Static/public-safety gate:
 Current baseline:
 
 ```text
-PASS: 59 static/public-safety checks passed.
+PASS: 61 static/public-safety checks passed.
 ```
 
 Isolated local-runtime E2E:

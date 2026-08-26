@@ -11,6 +11,8 @@ All notable changes to Academic Research Hub are documented here.
 - Support guidance, project Code of Conduct, and repeatable release checklist.
 - GitHub Actions YAML parsing with pinned PyYAML validation for repository metadata.
 - Isolated E2E harness hard-refuses reference deployment ports and uses the production `dsh` adapter ID contract.
+- Monthly Dependabot updates for GitHub Actions.
+- Migration/engineering story documenting the Windows socket, health-gate, DPAPI, and clean-profile lessons.
 
 
 ## [0.1.0] - 2026-08-26
