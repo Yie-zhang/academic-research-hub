@@ -1,5 +1,7 @@
 # Academic Research Hub
 
+[![CI](https://github.com/Yie-zhang/academic-research-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/Yie-zhang/academic-research-hub/actions/workflows/ci.yml)
+
 > **Status: pre-release Windows reference implementation**
 
 Academic Research Hub is a reproducible Windows orchestration layer for connecting ChatGPT to a local research/coding environment through **OpenAI Secure MCP Tunnel**, **Agent Helm**, **Serena**, and **DeepSeek Harness (DSH)**.
@@ -129,10 +131,10 @@ and synchronizes the configured DSH Web, Agent Helm, and tunnel health ports.
 
 ## Runtime states
 
-- **STOPPED** — no configured Hub component ports are listening.
-- **STARTING** — local components exist, but readiness/control-plane polling has not converged.
-- **DEGRADED** — only part of the stack is running or a configured port is owned by an unverified process.
-- **HEALTHY** — all components are verified, `/readyz` succeeds, and `commands_poll_last_successful_timestamp_seconds > 0`.
+- **STOPPED** 鈥?no configured Hub component ports are listening.
+- **STARTING** 鈥?local components exist, but readiness/control-plane polling has not converged.
+- **DEGRADED** 鈥?only part of the stack is running or a configured port is owned by an unverified process.
+- **HEALTHY** 鈥?all components are verified, `/readyz` succeeds, and `commands_poll_last_successful_timestamp_seconds > 0`.
 
 `/readyz` alone is intentionally not treated as proof of end-to-end connectivity.
 
@@ -147,7 +149,7 @@ Static/public-safety gate:
 Current baseline:
 
 ```text
-PASS: 48 static/public-safety checks passed.
+PASS: 51 static/public-safety checks passed.
 ```
 
 Isolated local-runtime E2E:

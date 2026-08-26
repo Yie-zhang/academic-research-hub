@@ -74,4 +74,4 @@ No secrets are stored in this document.
 
 A destructive handover test in which the public `Start-AcademicResearchHub.ps1` replaces an already-running production/private tunnel is intentionally not automated. Stopping that tunnel can sever the control channel used to perform the test.
 
-Before a tagged release, perform a controlled manual start test in an environment where losing the active tunnel does not strand the operator, or use a separate test Tunnel ID/workspace.
+Before declaring a deployment production-ready, perform a controlled manual start test in an environment where losing the active tunnel does not strand the operator, or use a separate test Tunnel ID/workspace.

@@ -10,7 +10,7 @@ function Pass([string]$m){$passes.Add($m)}
 function Fail([string]$m){$fails.Add($m)}
 
 $required=@(
- 'README.md','SECURITY.md','CONTRIBUTING.md','LICENSE','THIRD_PARTY.md','.gitignore','.github\workflows\ci.yml',
+ 'README.md','SECURITY.md','CONTRIBUTING.md','LICENSE','THIRD_PARTY.md','CHANGELOG.md','.gitignore','.github\workflows\ci.yml',
  'config\hub.config.example.psd1',
  'docs\ARCHITECTURE.md','docs\SECURITY_MODEL.md','docs\INSTALL_WINDOWS.md','docs\TESTING.md','docs\TROUBLESHOOTING.md',
  'examples\dsh.web.windows.patch.example.yml',

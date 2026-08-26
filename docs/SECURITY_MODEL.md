@@ -68,4 +68,6 @@ Proxy routing is opt-in. No proxy product or local port is hard-coded as a manda
 
 ## Remaining release risks
 
-A public release still requires a clean-machine install test, OSS-script end-to-end test, final license selection, and post-Git secret-history audit.
+The public pre-release has completed clean-profile installation, isolated local-runtime E2E, MIT license selection, post-commit history scanning, public fresh-clone verification, and CI.
+
+One destructive validation remains intentionally outside the automated release workflow: replacing the operator's only active real Secure MCP Tunnel with the public Start script. That handover can sever the control channel used to perform the test. Use a separate test Tunnel or an operator-safe manual environment before declaring a deployment production-ready.
