@@ -10,9 +10,9 @@ function Pass([string]$m){$passes.Add($m)}
 function Fail([string]$m){$fails.Add($m)}
 
 $required=@(
- 'README.md','SECURITY.md','CONTRIBUTING.md','LICENSE','THIRD_PARTY.md','CHANGELOG.md','.gitignore','.github\workflows\ci.yml',
+ 'README.md','SECURITY.md','CONTRIBUTING.md','LICENSE','THIRD_PARTY.md','CHANGELOG.md','SUPPORT.md','CODE_OF_CONDUCT.md','.gitignore','.github\workflows\ci.yml','.github\PULL_REQUEST_TEMPLATE.md','.github\ISSUE_TEMPLATE\bug_report.yml','.github\ISSUE_TEMPLATE\feature_request.yml','.github\ISSUE_TEMPLATE\config.yml',
  'config\hub.config.example.psd1',
- 'docs\ARCHITECTURE.md','docs\SECURITY_MODEL.md','docs\INSTALL_WINDOWS.md','docs\TESTING.md','docs\TROUBLESHOOTING.md',
+ 'docs\ARCHITECTURE.md','docs\SECURITY_MODEL.md','docs\INSTALL_WINDOWS.md','docs\TESTING.md','docs\TROUBLESHOOTING.md','docs\RELEASE_CHECKLIST.md',
  'examples\dsh.web.windows.patch.example.yml',
  'scripts\Hub.Config.ps1','scripts\Hub.Profile.ps1','scripts\Hub.Runtime.ps1',
  'scripts\Install-AcademicResearchHubDependencies.ps1',
@@ -21,7 +21,7 @@ $required=@(
  'scripts\Status-AcademicResearchHub.ps1',
  'scripts\Stop-AcademicResearchHub.ps1',
  'scripts\Test-AcademicResearchHub.ps1',
- 'tests\Invoke-LocalRuntimeE2E.ps1'
+ 'tests\\Invoke-LocalRuntimeE2E.ps1','tests\\validate_github_yaml.py'
 )
 foreach($r in $required){
     if(Test-Path -LiteralPath (Join-Path $root $r) -PathType Leaf){Pass "exists: $r"}else{Fail "missing: $r"}

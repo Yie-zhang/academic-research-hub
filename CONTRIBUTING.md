@@ -13,3 +13,5 @@ Run before submitting changes:
 ```
 
 Keep real values in `config\hub.config.local.psd1` or external credential storage. Documentation and examples must use placeholders, not real Tunnel IDs, usernames, research paths, or credentials.
+
+Pull requests should describe validation, compatibility, and security/privacy impact. Use the repository PR template. For runtime changes, run the isolated E2E harness when relevant. See [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md) for release gates.

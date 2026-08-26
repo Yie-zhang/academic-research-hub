@@ -76,6 +76,13 @@ function Stop-TestResiduals {
 }
 
 try {
+    # Guard: never allow the harness to target the reference deployment ports.
+    foreach ($reserved in @(3080,3457,3458)) {
+        if ($reserved -eq $DshWebPort -or $reserved -eq $AgentHelmPort -or $reserved -eq $SecureTunnelPort) {
+            throw "Refusing to run: a test port collides with reserved reference port $reserved."
+        }
+    }
+
     foreach ($port in @($DshWebPort,$AgentHelmPort,$SecureTunnelPort)) {
         Assert-PortFree $port
     }
@@ -119,7 +126,7 @@ try {
   config:
     daemonMode: auto
     daemonSocket: '\\.\pipe\$pipeName'
-    adapterId: dsh-e2e
+    adapterId: dsh
     host: 127.0.0.1
     port: $AgentHelmPort
     tokenFile: ''

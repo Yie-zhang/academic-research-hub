@@ -2,6 +2,17 @@
 
 All notable changes to Academic Research Hub are documented here.
 
+## [Unreleased]
+
+### Added
+
+- Structured bug and feature-request issue forms with explicit secret-redaction requirements.
+- Pull request template with validation, compatibility, and security/privacy checklists.
+- Support guidance, project Code of Conduct, and repeatable release checklist.
+- GitHub Actions YAML parsing with pinned PyYAML validation for repository metadata.
+- Isolated E2E harness hard-refuses reference deployment ports and uses the production `dsh` adapter ID contract.
+
+
 ## [0.1.0] - 2026-08-26
 
 First public pre-release of the Windows reference implementation.

@@ -131,10 +131,10 @@ and synchronizes the configured DSH Web, Agent Helm, and tunnel health ports.
 
 ## Runtime states
 
-- **STOPPED** 鈥?no configured Hub component ports are listening.
-- **STARTING** 鈥?local components exist, but readiness/control-plane polling has not converged.
-- **DEGRADED** 鈥?only part of the stack is running or a configured port is owned by an unverified process.
-- **HEALTHY** 鈥?all components are verified, `/readyz` succeeds, and `commands_poll_last_successful_timestamp_seconds > 0`.
+- **STOPPED** 闁?no configured Hub component ports are listening.
+- **STARTING** 闁?local components exist, but readiness/control-plane polling has not converged.
+- **DEGRADED** 闁?only part of the stack is running or a configured port is owned by an unverified process.
+- **HEALTHY** 闁?all components are verified, `/readyz` succeeds, and `commands_poll_last_successful_timestamp_seconds > 0`.
 
 `/readyz` alone is intentionally not treated as proof of end-to-end connectivity.
 
@@ -149,7 +149,7 @@ Static/public-safety gate:
 Current baseline:
 
 ```text
-PASS: 51 static/public-safety checks passed.
+PASS: 59 static/public-safety checks passed.
 ```
 
 Isolated local-runtime E2E:
@@ -183,9 +183,10 @@ Completed gates:
 Still intentionally not automated:
 
 - a destructive handover where the public Start script replaces the operator's only active Secure MCP Tunnel;
-- release tagging and publication.
 
 A separate test Tunnel or an operator-safe manual environment should be used for the destructive full Start/Tunnel handover test.
+
+Maintainer workflows are documented through issue/PR templates, [SUPPORT.md](SUPPORT.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md).
 
 ## Repository layout
 
@@ -202,4 +203,4 @@ tests/        isolated integration/E2E harness
 
 Academic Research Hub is released under the [MIT License](LICENSE).
 
-See also [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), and [THIRD_PARTY.md](THIRD_PARTY.md).
+See also [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [CONTRIBUTING.md](CONTRIBUTING.md), [THIRD_PARTY.md](THIRD_PARTY.md), and [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md).

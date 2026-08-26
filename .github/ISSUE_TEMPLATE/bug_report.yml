@@ -1,0 +1,45 @@
+﻿name: Bug report
+description: Report a reproducible defect in the Windows reference implementation
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include API keys, real Tunnel IDs, DPAPI blobs, tokens, private workspace IDs, or sensitive local paths.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Provide the smallest safe sequence that reproduces the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Environment
+      description: Windows, PowerShell, Node.js, DSH, Serena, tunnel-client, and integration versions.
+      placeholder: Windows 11; PowerShell 5.1; Node 24.x; DSH 0.1.x; Serena 1.x; tunnel-client 0.x
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Safe diagnostic output
+      description: Paste redacted Status/Test output only. Remove secrets, Tunnel IDs, usernames, private paths, and request/account metadata.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Safety checklist
+      options:
+        - label: I removed credentials, real Tunnel IDs, DPAPI blobs, private paths, and sensitive runtime metadata.
+          required: true
+        - label: I ran scripts/Test-AcademicResearchHub.ps1.
+          required: true
