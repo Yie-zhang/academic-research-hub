@@ -160,7 +160,7 @@ This test creates a temporary clean `DSH_HOME`, installs the pinned integration,
 
 The public Status script has also been validated read-only against a real working three-component Secure MCP Tunnel runtime and correctly returned `HEALTHY`.
 
-See [docs/TESTING.md](docs/TESTING.md).
+See [docs/TESTING.md](docs/TESTING.md) and [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 
 ## Release status
 
@@ -174,21 +174,23 @@ Completed gates:
 - configurable DSH/Agent Helm/Tunnel ports;
 - isolated local-runtime launch/status/stop E2E;
 - read-only `HEALTHY` observation against a real Secure MCP Tunnel runtime;
+- post-commit Git-history secret scanning;
+- public fresh-clone verification from GitHub;
 - MIT license and third-party dependency boundary.
 
 Still intentionally not automated:
 
 - a destructive handover where the public Start script replaces the operator's only active Secure MCP Tunnel;
-- post-commit Git-history secret scanning;
-- public GitHub release/tagging.
+- release tagging and publication.
 
 A separate test Tunnel or an operator-safe manual environment should be used for the destructive full Start/Tunnel handover test.
 
 ## Repository layout
 
 ```text
+.github/      CI workflow
 config/       public configuration template
-docs/         architecture, installation, security, testing
+docs/         architecture, installation, security, testing, troubleshooting
 examples/     non-secret DSH overlay example
 scripts/      bootstrap and lifecycle scripts
 tests/        isolated integration/E2E harness
